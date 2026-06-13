@@ -1,0 +1,16 @@
+{
+  "name": "bdd-cucumber-playwright",
+  "version": "1.0.0",
+  "description": "BDD tests with Cucumber (Gherkin) driving Playwright against the Sauce Demo store.",
+  "scripts": {
+    "test": "cucumber-js"
+  },
+  "keywords": ["cucumber", "bdd", "gherkin", "playwright", "qa"],
+  "author": "Mohamad Kais",
+  "license": "MIT",
+  "devDependencies": {
+    "@cucumber/cucumber": "^10.8.0",
+    "@playwright/test": "^1.45.0",
+    "playwright": "^1.45.0"
+  }
+}
